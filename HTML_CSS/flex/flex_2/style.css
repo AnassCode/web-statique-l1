@@ -1,0 +1,14 @@
+div{
+    border: 1px solid;
+    margin: 5px;
+    padding: 20px;
+}
+
+.conteneur{
+    display: flex;
+    flex-direction: row;
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column; */
+    /* flex-direction: column-reverse; */
+    height: 50vh;
+}

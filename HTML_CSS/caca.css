@@ -1,0 +1,3 @@
+button:not(button:nth-last-child(3)~button){
+    color: red;
+}

@@ -1,0 +1,19 @@
+div{
+    border: 1px solid;
+}
+.conteneur{
+    width: 400px;
+    height: 50vh;
+    display: flex;
+}
+
+
+.Bloc1{
+    width: 200px;
+    height: 100%;
+}
+
+.Bloc2{
+    width: 100px;
+    
+}
